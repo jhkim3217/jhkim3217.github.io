@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex, nofollow">
+<title>변산반도 겨울여행 · 여행노트</title>
+<link rel="icon" href="./wave.svg">
+<link rel="preload" href="./photos/sun.webp" as="image" fetchpriority="high">
+<link rel="preload" href="./fonts/WinterNote.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./plan.js"></script>
+<script defer src="./map.js"></script>
+<script defer src="./main.js"></script>
+</head>
+<body>
+<header>
+ <div class="wrap head">
+  <a class="brand" href="#schedule" aria-label="여행노트 첫 화면"><img src="./wave.svg" width="38" height="38" alt="">여행노트</a>
+  <nav aria-label="주요 메뉴"><a href="#schedule">여행 일정</a><a href="#places">장소 모음</a><a href="#tips">여행 정보</a></nav>
+  <div class="actions"><button data-act="reset" aria-label="일정 초기화"><i data-icon="undo"></i><span>초기화</span></button><button data-act="print" aria-label="두 날짜 일정 인쇄"><i data-icon="printer"></i><span>인쇄</span></button></div>
+ </div>
+</header>
+<section class="hero" aria-label="변산반도 사진">
+ <div class="cover" id="cover"></div>
+ <div class="wrap inner">
+  <div class="title">
+   <div class="eyebrow">WINTER ROAD TRIP</div>
+   <h1>변산반도 겨울여행</h1>
+   <div class="summary"><span><i data-icon="car"></i>대전 출발</span><b></b><span><i data-icon="moon"></i>1박 2일</span><b></b><span><i data-icon="bed"></i>소노벨 변산</span></div>
+  </div>
+  <div class="gallery">
+   <button class="credit" id="caption" data-act="credit" aria-label="사진 크게 보기 및 출처"></button>
+   <button class="circle" data-act="prev" aria-label="이전 사진"><i data-icon="prev"></i></button><button class="circle" data-act="next" aria-label="다음 사진"><i data-icon="next"></i></button>
+  </div>
+ </div>
+</section>
+<main class="wrap" id="main"></main>
+<div class="wrap" id="paper"></div>
+<footer class="wrap"><span>변산반도 겨울여행</span><span id="status"></span></footer>
+<div id="notice" aria-live="polite"></div>
+<dialog id="dialog" aria-labelledby="dialogtitle"></dialog>
+</body>
+</html>
